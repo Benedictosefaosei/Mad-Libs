@@ -28,7 +28,7 @@ No external libraries are required — only Python’s built-in modules (`os`, `
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/your-username/mad-libs.git
+   git clone https://github.com/Benedictosefaosei/mad-libs.git
    cd mad-libs
    ```
 
